@@ -7,7 +7,8 @@ by themselves and offer the update.
 
 ## Downloads
 
-Everything is on the [latest release](https://github.com/DadaSauce/DeskPet/releases/latest):
+The Mac app is in this repo: [`Mac/Desk_Pet_Mac.zip`](Mac/Desk_Pet_Mac.zip) (version 1.1.0).
+It and the firmware are also on the [latest release](https://github.com/DadaSauce/DeskPet/releases/latest):
 
 | File | What it is |
 |---|---|
@@ -29,7 +30,8 @@ Each pet has its own quick start (two pages) and user guide (every menu, setting
 
 ## Installing the Mac app
 
-1. Download `Desk_Pet_Mac.zip`, unzip it, and drag **Desk Pet** to Applications.
+1. Download [`Mac/Desk_Pet_Mac.zip`](Mac/Desk_Pet_Mac.zip) (or `Desk_Pet_Mac.zip` from the
+   latest release: the same app), unzip it, and drag **Desk Pet** to Applications.
 2. Open it. The app isn't signed by Apple, so macOS stops it the first time:
    click **Done**, open **System Settings › Privacy & Security**, scroll down
    and click **Open Anyway**. You only do this once.
