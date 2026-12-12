@@ -7,7 +7,7 @@ by themselves and offer the update.
 
 ## Downloads
 
-The Mac app is in this repo: [`Mac/Desk_Pet_Mac.zip`](Mac/Desk_Pet_Mac.zip) (version 1.1.6).
+The Mac app is in this repo: [`Mac/Desk_Pet_Mac.zip`](Mac/Desk_Pet_Mac.zip) (version 1.1.7).
 It and the firmware are also on the [latest release](https://github.com/DadaSauce/DeskPet/releases/latest):
 
 | File | What it is |
